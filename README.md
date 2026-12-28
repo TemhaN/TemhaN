@@ -1,7 +1,6 @@
 <div align="center">
   <a href="https://gitshine.com/widgets"><img src="https://gitshine.com/banner?title=TemhaN&amp;subtitle=Mobile+development+%C2%B7+Backend+%C2%B7+Game+development&amp;theme=catppuccin" alt="TemhaN — Mobile development, backend and game development" width="840" /></a>
 
-  <p><strong>Software developer</strong> · Building mobile apps, backend services and games.</p>
   <p><a href="https://t.me/TemhaN_UwU">Telegram</a> &nbsp;·&nbsp; <a href="mailto:temhan2005s@gmail.com">Email</a> &nbsp;·&nbsp; <a href="https://vk.com/temhan">VK</a></p>
 </div>
 
