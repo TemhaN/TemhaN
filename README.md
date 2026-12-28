@@ -1,45 +1,80 @@
 <div align="center">
-  <img src="https://i.imgur.com/3KDnp47.gif" width="500" style="max-width: 100%;" />
+  <a href="https://gitshine.com/widgets"><img src="https://gitshine.com/banner?title=TemhaN&amp;subtitle=Mobile+development+%C2%B7+Backend+%C2%B7+Game+development&amp;theme=catppuccin" alt="TemhaN — Mobile development, backend and game development" width="840" /></a>
+
+  <p><strong>Software developer</strong> · Building mobile apps, backend services and games.</p>
+  <p><a href="https://t.me/TemhaN_UwU">Telegram</a> &nbsp;·&nbsp; <a href="mailto:temhan2005s@gmail.com">Email</a> &nbsp;·&nbsp; <a href="https://vk.com/temhan">VK</a></p>
 </div>
 
-<br>
+---
 
-## Привет, я TemhaN! 👋
+<h2 align="center">GitHub activity</h2>
 
-<div style="display: flex; align-items: center; justify-content: center; gap: 10px;">
-  <img src="https://raw.githubusercontent.com/innng/innng/master/assets/kyubey.gif" height="40" />
-  <span style="color: #00CED1; font-style: italic;">_Люблю кодить, учиться и создавать что-то крутое_</span>
-</div>
+<p align="center"><img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=temhan&amp;theme=rose_pine&amp;animation=rise" alt="GitHub activity and contribution history" width="700" /></p>
+<p align="center"><img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=temhan&amp;theme=rose_pine&amp;animation=rise" alt="Repositories by language" width="340" /></p>
 
-<br>
-<div align="center" style="display: flex; flex-direction: row; align-items: center; justify-content: center; gap: 30px; max-width: 100%; width: fit-content; margin: 0 auto;">
-  <a href="https://t.me/TemhaN_UwU"><img src="https://img.shields.io/badge/Telegram-2CA5E0?style=flat&logo=telegram&logoColor=white" alt="Telegram" style="height: 25px;" /></a>
-  <a href="mailto:temhan2005s@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white" alt="Email" style="height: 25px;" /></a>
-  <a href="https://vk.com/temhan"><img src="https://img.shields.io/badge/VK-4680C2?style=flat&logo=vk&logoColor=white" alt="VK" style="height: 25px;" /></a>
-</div>
+---
 
-<br>
+<h2 align="center">Tech stack</h2>
 
-### 📊 Статистика GitHub
+<h3 align="center">Languages</h3>
+<p align="center">
+  <img src="assets/skills/go.svg" width="48" height="48" alt="Go" title="Go" />
+  <img src="assets/skills/python.svg" width="48" height="48" alt="Python" title="Python" />
+  <img src="assets/skills/csharp.svg" width="48" height="48" alt="C#" title="C#" />
+  <img src="assets/skills/dart.svg" width="48" height="48" alt="Dart" title="Dart" />
+  <img src="assets/skills/kotlin.svg" width="48" height="48" alt="Kotlin" title="Kotlin" />
+  <img src="assets/skills/gdscript.svg" width="48" height="48" alt="GDScript (Godot)" title="GDScript (Godot)" />
+  <img src="assets/skills/php.svg" width="48" height="48" alt="PHP" title="PHP" />
+  <img src="assets/skills/js.svg" width="48" height="48" alt="JavaScript" title="JavaScript" />
+</p>
 
-| <img src="https://github-readme-stats.vercel.app/api?username=TemhaN&show_icons=true&theme=dracula" style="max-width: 45%; height: 200px; object-fit: cover;" /> | <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=TemhaN&layout=compact&theme=dracula" style="max-width: 45%; height: 200px; object-fit: cover;" /> |
-| ------------- | ------------- |
+<h3 align="center">Web &amp; mobile</h3>
+<p align="center">
+  <img src="assets/skills/html.svg" width="48" height="48" alt="HTML5" title="HTML5" />
+  <img src="assets/skills/css.svg" width="48" height="48" alt="CSS3" title="CSS3" />
+  <img src="assets/skills/vue.svg" width="48" height="48" alt="Vue.js" title="Vue.js" />
+  <img src="assets/skills/nuxt.svg" width="48" height="48" alt="Nuxt.js" title="Nuxt.js" />
+  <img src="assets/skills/flutter.svg" width="48" height="48" alt="Flutter" title="Flutter" />
+  <img src="assets/skills/android-studio.svg" width="48" height="48" alt="Android Studio" title="Android Studio" />
+  <img src="assets/skills/android.svg" width="48" height="48" alt="Android" title="Android" />
+</p>
 
-### 🛠 Навыки
+<h3 align="center">Backend &amp; databases</h3>
+<p align="center">
+  <img src="assets/skills/django.svg" width="48" height="48" alt="Django" title="Django" />
+  <img src="assets/skills/laravel.svg" width="48" height="48" alt="Laravel" title="Laravel" />
+  <img src="assets/skills/nodejs.svg" width="48" height="48" alt="Node.js" title="Node.js" />
+  <img src="assets/skills/postgresql.svg" width="48" height="48" alt="PostgreSQL" title="PostgreSQL" />
+  <img src="assets/skills/mysql.svg" width="48" height="48" alt="MySQL" title="MySQL" />
+  <img src="assets/skills/mongodb.svg" width="48" height="48" alt="MongoDB" title="MongoDB" />
+  <img src="assets/skills/redis.svg" width="48" height="48" alt="Redis" title="Redis" />
+</p>
 
-<div align="center" style="display: flex; flex-direction: row; justify-content: space-around; gap: 20px; max-width: 100%; overflow-x: auto;">
+<h3 align="center">DevOps &amp; tools</h3>
+<p align="center">
+  <img src="assets/skills/docker.svg" width="48" height="48" alt="Docker" title="Docker" />
+  <img src="assets/skills/git.svg" width="48" height="48" alt="Git" title="Git" />
+  <img src="assets/skills/github.svg" width="48" height="48" alt="GitHub" title="GitHub" />
+  <img src="assets/skills/gitlab.svg" width="48" height="48" alt="GitLab" title="GitLab" />
+  <img src="assets/skills/github-actions.svg" width="48" height="48" alt="GitHub Actions" title="GitHub Actions" />
+  <img src="assets/skills/linux.svg" width="48" height="48" alt="Linux" title="Linux" />
+  <img src="assets/skills/bash.svg" width="48" height="48" alt="Shell / CLI" title="Shell / CLI" />
+  <img src="assets/skills/yarn.svg" width="48" height="48" alt="Yarn" title="Yarn" />
+</p>
 
-| **Front End** | **Back End** | **Tools & Deployment** | **Office** | **Design** | **3D** |
-|---------------|--------------|------------------------|------------|------------|--------|
-| ![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat&logo=html5&logoColor=white) | ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white) | ![CLI](https://img.shields.io/badge/CLI-000000?style=flat&logo=powershell&logoColor=white) | ![Microsoft Office](https://img.shields.io/badge/MS%20Office-FFFFFF?style=flat&logo=microsoft&logoColor=D83B01) | ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat&logo=figma&logoColor=white) | ![Blender](https://img.shields.io/badge/Blender-F5792A?style=flat&logo=blender&logoColor=white) |
-| ![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat&logo=css3&logoColor=white) | ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white) | ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white) | ![Word](https://img.shields.io/badge/Word-2B579A?style=flat&logo=microsoft-word&logoColor=white) | ![Photoshop](https://img.shields.io/badge/Photoshop-31A8FF?style=flat&logo=adobe-photoshop&logoColor=white) | ![Cinema4D](https://img.shields.io/badge/Cinema4D-011F4B?style=flat&logo=cinema-4d&logoColor=white) |
-| ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat&logo=bootstrap&logoColor=white) | ![JSON](https://img.shields.io/badge/JSON-000000?style=flat&logo=json&logoColor=white) | ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white) | ![Excel](https://img.shields.io/badge/Excel-217346?style=flat&logo=microsoft-excel&logoColor=white) | ![Illustrator](https://img.shields.io/badge/Illustrator-FF9A00?style=flat&logo=adobe-illustrator&logoColor=white) | |
-| ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black) | ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat&logo=laravel&logoColor=white) | ![NPM](https://img.shields.io/badge/NPM-CB3837?style=flat&logo=npm&logoColor=white) | ![PowerPoint](https://img.shields.io/badge/PowerPoint-B7472A?style=flat&logo=microsoft-powerpoint&logoColor=white) | | |
-| ![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=flat&logo=vue.js&logoColor=white) | ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white) | ![Yarn](https://img.shields.io/badge/Yarn-2C8EBB?style=flat&logo=yarn&logoColor=white) | | | |
-| ![Nuxt.js](https://img.shields.io/badge/Nuxt.js-00DC82?style=flat&logo=nuxt.js&logoColor=white) | ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white) | | | | |
-| ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white) | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) | | | | |
-| ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat&logo=dart&logoColor=white) | ![ASP.NET Core](https://img.shields.io/badge/ASP.NET%20Core-512BD4?style=flat&logo=dotnet&logoColor=white) | | | | |
-| ![WPF](https://img.shields.io/badge/WPF-512BD4?style=flat&logo=dotnet&logoColor=white) | ![C#](https://img.shields.io/badge/C%23-239120?style=flat&logo=c-sharp&logoColor=white) | | | | |
+<h3 align="center">Game development &amp; design</h3>
+<p align="center">
+  <img src="assets/skills/unity.svg" width="48" height="48" alt="Unity" title="Unity" />
+  <img src="assets/skills/figma.svg" width="48" height="48" alt="Figma" title="Figma" />
+  <img src="assets/skills/blender.svg" width="48" height="48" alt="Blender" title="Blender" />
+  <img src="assets/skills/ps.svg" width="48" height="48" alt="Adobe Photoshop" title="Adobe Photoshop" />
+  <img src="assets/skills/ai.svg" width="48" height="48" alt="Adobe Illustrator" title="Adobe Illustrator" />
+</p>
 
-</div>
+<details>
+<summary>Additional technologies & tools</summary>
+
+Bootstrap · .NET / ASP.NET Core · WPF · Nginx · npm · JSON · Docker Compose · Cinema 4D · Microsoft Office (Word, Excel, PowerPoint).
+
+</details>
 
